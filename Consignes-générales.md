@@ -16,20 +16,26 @@ Le projet se focalise sur
 
 Le rapport doit être rendu ici : [https://classroom.github.com/a/7ksZ7Wpf](https://classroom.github.com/a/7ksZ7Wpf)
 
-- **Checkpoints techniques** (11/20): 
-1. Utilisation des modèles individuels
-2. Couplage entre les modèles racinaires et le modèle de culture
-3. Utilisation des modèles couplés sur une saison de culture (dynamique)
-4. Analyse de l’interaction entre rendements et racines
-5. Optimisation du système racinaire en situation de déficit hydrique
-- **Checkpoints méthodologique et théorique** (6/20):
-1. Bibliographie pertinente (justification des scénarios)
-2. Plan de simulations
-3. Code commenté
-4. Discussion argumentée et en lien avec la literature scientifique
-- **Checkpoints collaboratif** (3/20) 
-1. Partage de code
-2. Co-authorship
+**Deliverable final: Jupyter ou RMarkdown notebook qui tourne**
+
+- Checkpoints techniques (9/20): 
+1. Utilisation des modèles individuels (/1)
+2. Couplage entre les modèles racinaires et le modèle de culture (/2)
+3. Utilisation des modèles couplés sur une saison de culture (dynamique) (/2)
+4. Analyse de l’interaction entre rendements et racines (/2)
+5. Optimisation du système racinaire en situation de déficit hydrique (/2)
+- Checkpoints méthodologique et théorique (6/20) 
+6. Bibliographie pertinente (justification des scénarios) (/2)
+7. Plan de simulations (/1)
+8. Code commenté (/1)
+9. Discussion argumentée et en lien avec la literature scientifique (/2)
+- Checkpoints collaboratif (3/20) 
+10. Partage de code (/1)
+11. Co-authorship (/2)
+- Checkpoints conference (2/20) 
+12. Ticket d’entrée (/1)
+13. Questions (/1)
+
 
 ## Collaborations 
 

@@ -1,4 +1,4 @@
-Le projet vise a comprendre quels traits racinaires (anatomiques et architecturaux) influencent le rendement en condition de sécheresse chez le maïs. 
+Le projet vise a comprendre quels traits racinaires influencent le rendement en condition de sécheresse chez le maïs. 
 
 Afin de completer le projet vous devrez : 
 

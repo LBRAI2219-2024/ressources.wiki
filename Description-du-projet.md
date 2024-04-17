@@ -10,7 +10,7 @@ Afin de completer le projet vous devrez :
 
 Le but du projet **n'est pas** d'avoir un pipeline de modélisation qui permet de faire tourner automatiquement les différentes modèles et les faire communiquer entre eux. C'est un exercice trop difficile dans le cadre de ce cours (mais on a des mémoires et des doctorats là dessus si vous voulez ;) ). 
 
-Ce que l'ont vous demande est de savoir faire tourner les différents modèles au niveau de l'architecture et de l'anatomie de manière individuelle, et de savoir transférer les informations d'un modèle à l'autre. Les résultats ainsi simulés seront utilisé comme inputs pour la simulation au niveau du champ. 
+Ce que l'ont vous demande est de savoir faire tourner les différents modèles au niveau de l'architecture de manière individuelle, et de savoir transférer les informations d'un modèle à l'autre. Les résultats ainsi simulés seront utilisé comme inputs pour la simulation au niveau du champ. 
 
 Le repertoire classroom pour le projet est disponible ici : https://classroom.github.com/a/J-seZeYG 
 

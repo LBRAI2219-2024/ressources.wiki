@@ -1,6 +1,6 @@
 Le projet vise a comprendre quels traits racinaires (anatomiques et architecturaux) influencent le rendement en condition de sécheresse chez le maïs. 
 
-Afin de complêter le projet vous devrez : 
+Afin de completer le projet vous devrez : 
 
 1. modéliser de l’architecture racinaire d'une plante de maïs, sur base d'un jeu de paramètres donné.
 2. utiliser les résultats des modèles structuraux pour prédire les paramètres hydrauliques au niveau de la plante (en incluant, si vous le juger pertinent, l'impact de la capacitance hydraulique)
